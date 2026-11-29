@@ -20,6 +20,26 @@ mvn compile exec:java
 Server mặc định lắng nghe tại cổng `8080`, địa chỉ WebSocket là `ws://localhost:8080`.
 Dừng server bằng `Ctrl+C`.
 
+## Chạy bằng Docker và deploy trên Render
+
+Từ thư mục gốc repo, build và chạy thử image:
+
+```powershell
+docker build -t lu-khach-server .\source\server
+docker run --rm -p 8080:8080 -e PORT=8080 lu-khach-server
+```
+
+Server đọc cổng từ tham số dòng lệnh; Docker truyền biến `PORT` vào tham số đó.
+Khi deploy trên Render, chọn **New Web Service → Docker**, kết nối repo này, đặt
+branch `main` và **Root Directory** là `source/server`. Để trống Build Command và
+Start Command vì Dockerfile đã khai báo cách build/chạy. Render cấp `PORT` cho
+container; không cần đặt cổng cố định trong dashboard. Mỗi lần push lên `main`,
+Render có thể tự build và deploy lại service.
+
+Sau khi deploy thành công, dùng domain Render trong frontend với giao thức
+WebSocket bảo mật, ví dụ `wss://ten-service.onrender.com`. Frontend HTTPS phải
+kết nối `wss://`, không dùng `ws://`.
+
 ## Map runtime
 
 Server nạp `src/main/resources/maps/world.generated.json`, được xuất từ `source/common/maps/world.tmj`. WorldMap ánh xạ collision sang tiles (0 đi được, 1 bị chặn) và spawns sang playerSpawns. Không tạo bản đồ thay thế. Nếu map chưa định nghĩa safeZone, metadata này chỉ bao các điểm spawn để tương thích contract client; chưa có luật chiến đấu vùng an toàn.
