@@ -1,8 +1,11 @@
 package com.game.model;
 
+import com.game.features.combat.MobCatalog;
+
 public final class Mob extends CombatEntity {
     public static final int DEFAULT_SLIME_HP = 40;
     private final String kind;
+    private final transient MobCatalog.Stats stats;
     private int spawnGeneration = 1;
 
     private final transient String spawnZoneId;
@@ -25,7 +28,14 @@ public final class Mob extends CombatEntity {
             int leashRadius,
             int respawnSeconds
     ) {
-        super(id, x, y, DEFAULT_SLIME_HP);
+        this(id, kind, spawnZoneId, x, y, aggroRadius, leashRadius, respawnSeconds,
+                MobCatalog.forSpawn(kind, spawnZoneId));
+    }
+
+    public Mob(String id, String kind, String spawnZoneId, int x, int y,
+               int aggroRadius, int leashRadius, int respawnSeconds, MobCatalog.Stats stats) {
+        super(id, x, y, stats.maxHp());
+        this.stats = stats;
         this.kind = kind;
         this.spawnZoneId = spawnZoneId;
         this.homeX = x;
@@ -36,15 +46,16 @@ public final class Mob extends CombatEntity {
     }
 
     public Mob(String id, String kind, String zoneId, int x, int y, int maxHp) {
-        super(id, x, y, maxHp);
-        this.kind = kind;
-        this.spawnZoneId = zoneId;
-        this.homeX = x;
-        this.homeY = y;
-        this.aggroRadius = 0;
-        this.leashRadius = 0;
-        this.respawnSeconds = 15;
+        this(id, kind, zoneId, x, y, 0, 0, 15,
+                new MobCatalog.Stats(maxHp, MobCatalog.DEFAULT.damage(),
+                        MobCatalog.DEFAULT.attackTicks(), MobCatalog.DEFAULT.moveTicks()));
     }
+
+    public int getDamage() { return stats.damage(); }
+
+    public int getAttackTicks() { return stats.attackTicks(); }
+
+    public int getMoveTicks() { return stats.moveTicks(); }
 
     public String getKind() {
         return kind;
@@ -103,7 +114,7 @@ public final class Mob extends CombatEntity {
     }
 
     public void consumeMoveCooldown(long tick) {
-        nextMoveTick = tick + 4;
+        nextMoveTick = tick + stats.moveTicks();
     }
 
     @Override

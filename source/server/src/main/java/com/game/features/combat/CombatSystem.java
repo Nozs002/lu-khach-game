@@ -60,12 +60,12 @@ public final class CombatSystem {
             if (target == null || !target.isAlive() || navigation.isSafe(attacker)
                     || navigation.isSafe(target) || CombatNavigation.distance(attacker, target) != 1) continue;
 
-            int baseDamage = attacker instanceof Player player ? player.getDamage() : CombatConfig.MOB_DAMAGE;
+            int baseDamage = attacker instanceof Player player ? player.getDamage() : ((Mob) attacker).getDamage();
             int armor = target instanceof Player player ? player.getArmor() : 0;
             int amount = Math.min(target.getHp(), Math.max(1, baseDamage - armor));
             attacker.setState(playerAttack ? "ATTACKING" : "ATTACK");
             attacker.consumeCooldown(tick, playerAttack
-                    ? CombatConfig.PLAYER_ATTACK_TICKS : CombatConfig.MOB_ATTACK_TICKS);
+                    ? CombatConfig.PLAYER_ATTACK_TICKS : ((Mob) attacker).getAttackTicks());
             boolean died = target.receiveDamage(amount);
             emit.accept("DAMAGE", new DamageEvent(attacker.getId(), target.getId(), amount));
 
