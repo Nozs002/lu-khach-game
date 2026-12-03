@@ -13,6 +13,7 @@ public class Player extends CombatEntity {
     private final int damage;
     private final int armor;
     private Long respawnReadyTick;
+    private String equippedWeaponId;
     private transient Queue<Point> path = new ArrayDeque<>();
     private transient long lastChatTimestampMs;
 
@@ -47,6 +48,14 @@ public class Player extends CombatEntity {
 
     public boolean isDead() {
         return !isAlive();
+    }
+
+    public String getEquippedWeaponId() {
+        return equippedWeaponId;
+    }
+
+    public void equipWeapon(String itemId) {
+        equippedWeaponId = itemId;
     }
 
     public Long getRespawnReadyTick() {

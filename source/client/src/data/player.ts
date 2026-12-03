@@ -13,4 +13,5 @@ export interface Player {
     state: 'IDLE' | 'MOVING' | 'ATTACKING' | 'DEAD';
     targetId?: string | null;
     respawnReadyTick?: number | null;
+    equippedWeaponId?: string | null;
 }
