@@ -1,8 +1,8 @@
 package com.game.handler;
 
+import com.game.features.loot.LootSystem.GroundItem;
 import com.game.model.Mob;
 import com.game.model.NetworkMessage;
-import com.game.features.loot.LootSystem.GroundItem;
 import com.game.model.Player;
 import com.game.world.WorldContext;
 import com.game.world.WorldMap;
@@ -38,24 +38,13 @@ public class JoinHandler {
             WorldMap worldMap,
             Collection<Mob> mobs
     ) {
-        this(players, gson, maxPlayers, worldMap, mobs, List.of());
-    }
-
-    public JoinHandler(
-            Map<WebSocket, Player> players,
-            Gson gson,
-            int maxPlayers,
-            WorldMap worldMap,
-            Collection<Mob> mobs,
-            Collection<GroundItem> drops
-    ) {
         this.players = players;
         this.gson = gson;
         this.maxPlayers = maxPlayers;
         this.worldMap = worldMap;
         this.mobs = mobs;
         this.worldContext = null;
-        this.drops = drops;
+        this.drops = List.of();
     }
 
     public JoinHandler(
@@ -115,12 +104,12 @@ public class JoinHandler {
         welcomeMsg.payload = players.values();
         welcomeMsg.map = worldMap.toClientData();
         welcomeMsg.mobs = new ArrayList<>(worldContext != null ? worldContext.getMobs() : mobs);
+        welcomeMsg.drops = new ArrayList<>(drops);
         if (worldContext != null) {
             welcomeMsg.tick = worldContext.getCurrentTick();
             welcomeMsg.tickDurationMs = TICK_DURATION_MS;
             welcomeMsg.items = worldContext.getItems();
         }
-        welcomeMsg.drops = new ArrayList<>(drops);
         conn.send(gson.toJson(welcomeMsg));
         return newPlayer;
     }

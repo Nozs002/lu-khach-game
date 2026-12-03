@@ -20,17 +20,25 @@ mvn compile exec:java
 Server mặc định lắng nghe tại cổng `8080`, địa chỉ WebSocket là `ws://localhost:8080`.
 Dừng server bằng `Ctrl+C`.
 
-## Vật phẩm rơi từ quái
+## Chạy bằng Docker và deploy trên Render
 
-Mỗi lần quái chết, server quay hai lượt độc lập: 70% rơi một bình máu và
-50% rơi một vũ khí ngẫu nhiên trong 5 loại (cần câu, xương, rìu, gậy, đại kiếm).
-Mỗi vũ khí có xác suất 10% trên mỗi lần quái chết. Kết quả tổng hợp:
-35% cả hai, 35% chỉ máu, 15% chỉ vũ khí, 15% không rơi gì.
-Vật phẩm nằm tại ô quái chết và được đồng bộ qua `WELCOME.drops` và
-`STATE_UPDATE.drops`, kể cả cho người vào sau. Nhân vật còn sống đi vào ô có
-vũ khí sẽ tự nhặt và trang bị, thay vũ khí cũ. Server xóa vũ khí đã nhặt khỏi
-đất và đồng bộ `equippedWeaponId` trong trạng thái người chơi. Ô vũ khí nằm
-dưới bản đồ khám phá. Vũ khí hiện chưa thay đổi sát thương; dùng bình máu chưa triển khai.
+Từ thư mục gốc repo, build và chạy thử image:
+
+```powershell
+docker build -t lu-khach-server .\source\server
+docker run --rm -p 8080:8080 -e PORT=8080 lu-khach-server
+```
+
+Server đọc cổng từ tham số dòng lệnh; Docker truyền biến `PORT` vào tham số đó.
+Khi deploy trên Render, chọn **New Web Service → Docker**, kết nối repo này, đặt
+branch `main` và **Root Directory** là `source/server`. Để trống Build Command và
+Start Command vì Dockerfile đã khai báo cách build/chạy. Render cấp `PORT` cho
+container; không cần đặt cổng cố định trong dashboard. Mỗi lần push lên `main`,
+Render có thể tự build và deploy lại service.
+
+Sau khi deploy thành công, dùng domain Render trong frontend với giao thức
+WebSocket bảo mật, ví dụ `wss://ten-service.onrender.com`. Frontend HTTPS phải
+kết nối `wss://`, không dùng `ws://`.
 
 ## Map runtime
 
