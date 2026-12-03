@@ -3983,604 +3983,594 @@
          "name":"npcs",
          "objects":[
                 {
-                    "height": 0,
-                    "id": 84,
-                    "name": "Người hướng dẫn",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":84,
+                 "name":"Ng\u01b0\u1eddi h\u01b0\u1edbng d\u1eabn",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "village_elder"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"village_elder"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "village_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"village_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "Trưởng làng"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"Tr\u01b0\u1edfng l\u00e0ng"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "Trưởng làng"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"Tr\u01b0\u1edfng l\u00e0ng"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "village_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 793,
-                    "y": 3720.5
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"village_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":793,
+                 "y":3720.5
                 }, 
                 {
-                    "height": 0,
-                    "id": 86,
-                    "name": "Thợ rèn",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":86,
+                 "name":"Th\u1ee3 r\u00e8n",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "blacksmith"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"blacksmith"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "blacksmith_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"blacksmith_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "Thợ rèn"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"Th\u1ee3 r\u00e8n"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "Thợ rèn"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"Th\u1ee3 r\u00e8n"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "blacksmith_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 551.5,
-                    "y": 3885
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"blacksmith_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":551.5,
+                 "y":3885
                 }, 
                 {
-                    "height": 0,
-                    "id": 88,
-                    "name": "Chủ trọ",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":88,
+                 "name":"Ch\u1ee7 tr\u1ecd",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "innkeeper"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"innkeeper"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "innkeeper_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"innkeeper_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "Chủ trọ"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"Ch\u1ee7 tr\u1ecd"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "Chủ trọ"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"Ch\u1ee7 tr\u1ecd"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "innkeeper_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 649,
-                    "y": 3723
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"innkeeper_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":649,
+                 "y":3723
                 }, 
                 {
-                    "height": 0,
-                    "id": 89,
-                    "name": "Trưởng làng cát",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":89,
+                 "name":"Tr\u01b0\u1edfng l\u00e0ng c\u00e1t",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "desert_elder"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"desert_elder"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "sand_elder_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"sand_elder_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "Trưởng làng cát"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"Tr\u01b0\u1edfng l\u00e0ng c\u00e1t"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "Trưởng làng cát"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"Tr\u01b0\u1edfng l\u00e0ng c\u00e1t"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "sand_elder_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 152,
-                    "y": 4443.5
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"sand_elder_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":152,
+                 "y":4443.5
                 }, 
                 {
-                    "height": 0,
-                    "id": 90,
-                    "name": "Hội trưởng thương nhân",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":90,
+                 "name":"H\u1ed9i tr\u01b0\u1edfng th\u01b0\u01a1ng nh\u00e2n",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "merchant_leader"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"merchant_leader"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "merchant_leader_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"merchant_leader_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "Hội trưởng thương nhân"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"H\u1ed9i tr\u01b0\u1edfng th\u01b0\u01a1ng nh\u00e2n"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "Hội trưởng thương nhân"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"H\u1ed9i tr\u01b0\u1edfng th\u01b0\u01a1ng nh\u00e2n"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "merchant_leader_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 1930,
-                    "y": 3815
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"merchant_leader_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":1930,
+                 "y":3815
                 }, 
                 {
-                    "height": 0,
-                    "id": 91,
-                    "name": "Kiểm lâm",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":91,
+                 "name":"Ki\u1ec3m l\u00e2m",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "ranger"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"ranger"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "forest_ranger_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"forest_ranger_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "Kiểm lâm"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"Ki\u1ec3m l\u00e2m"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "Kiểm lâm"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"Ki\u1ec3m l\u00e2m"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "forest_ranger_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 1206.33333333333,
-                    "y": 2777.66666666667
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"forest_ranger_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":1206.33333333333,
+                 "y":2777.66666666667
                 }, 
                 {
-                    "height": 0,
-                    "id": 92,
-                    "name": "Kiểm lâm cũ",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":92,
+                 "name":"Ki\u1ec3m l\u00e2m c\u0169",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "retired_ranger"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"retired_ranger"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "retired_ranger_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"retired_ranger_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "Kiểm lâm cũ"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"Ki\u1ec3m l\u00e2m c\u0169"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "Kiểm lâm cũ"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"Ki\u1ec3m l\u00e2m c\u0169"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "retired_ranger_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 1415,
-                    "y": 1385.5
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"retired_ranger_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":1415,
+                 "y":1385.5
                 }, 
                 {
-                    "height": 0,
-                    "id": 93,
-                    "name": "Lữ khách",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":93,
+                 "name":"L\u1eef kh\u00e1ch",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "traveler"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"traveler"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "traveler_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"traveler_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "Lữ khách"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"L\u1eef kh\u00e1ch"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "Lữ khách"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"L\u1eef kh\u00e1ch"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "traveler_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 1432.66666666667,
-                    "y": 4852
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"traveler_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":1432.66666666667,
+                 "y":4852
                 }, 
                 {
-                    "height": 0,
-                    "id": 94,
-                    "name": "Thợ câu cá",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":94,
+                 "name":"Th\u1ee3 c\u00e2u c\u00e1",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "fisherman"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"fisherman"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "fisherman_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"fisherman_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "Thợ câu cá"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"Th\u1ee3 c\u00e2u c\u00e1"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "Thợ câu cá"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"Th\u1ee3 c\u00e2u c\u00e1"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "fisherman_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 184.666666666667,
-                    "y": 3717.33333333333
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"fisherman_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":184.666666666667,
+                 "y":3717.33333333333
                 }, 
                 {
-                    "height": 0,
-                    "id": 95,
-                    "name": "?????",
-                    "opacity": 1,
-                    "point": true,
-                    "properties": [
+                 "height":0,
+                 "id":95,
+                 "name":"?????",
+                 "opacity":1,
+                 "point":true,
+                 "properties":[
                         {
-                            "name": "characterId",
-                            "type": "string",
-                            "value": "mysterious_stranger"
-                        },
+                         "name":"characterId",
+                         "type":"string",
+                         "value":"mysterious_stranger"
+                        }, 
                         {
-                            "name": "dialogueId",
-                            "type": "string",
-                            "value": "mysterious_stranger_01_intro"
-                        },
+                         "name":"dialogueId",
+                         "type":"string",
+                         "value":"mysterious_stranger_01_intro"
+                        }, 
                         {
-                            "name": "displayName",
-                            "type": "string",
-                            "value": "?????"
-                        },
+                         "name":"displayName",
+                         "type":"string",
+                         "value":"?????"
+                        }, 
                         {
-                            "name": "enabled",
-                            "type": "bool",
-                            "value": true
-                        },
+                         "name":"enabled",
+                         "type":"bool",
+                         "value":true
+                        }, 
                         {
-                            "name": "facing",
-                            "type": "string",
-                            "value": "down"
-                        },
+                         "name":"facing",
+                         "type":"string",
+                         "value":"down"
+                        }, 
                         {
-                            "name": "interactionRadius",
-                            "type": "int",
-                            "value": 2
-                        },
+                         "name":"interactionRadius",
+                         "type":"int",
+                         "value":2
+                        }, 
                         {
-                            "name": "interactionType",
-                            "type": "string",
-                            "value": "dialogue"
-                        },
+                         "name":"interactionType",
+                         "type":"string",
+                         "value":"dialogue"
+                        }, 
                         {
-                            "name": "name",
-                            "type": "string",
-                            "value": "?????"
-                        },
+                         "name":"name",
+                         "type":"string",
+                         "value":"?????"
+                        }, 
                         {
-                            "name": "npcId",
-                            "type": "string",
-                            "value": "mysterious_stranger_01"
-                        }
-                    ],
-                    "rotation": 0,
-                    "type": "",
-                    "visible": true,
-                    "width": 0,
-                    "x": 152,
-                    "y": 4056.66666666667
+                         "name":"npcId",
+                         "type":"string",
+                         "value":"mysterious_stranger_01"
+                        }],
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":0,
+                 "x":152,
+                 "y":4056.66666666667
                 }],
          "opacity":1,
          "type":"objectgroup",

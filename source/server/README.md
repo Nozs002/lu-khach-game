@@ -20,6 +20,63 @@ mvn compile exec:java
 Server mặc định lắng nghe tại cổng `8080`, địa chỉ WebSocket là `ws://localhost:8080`.
 Dừng server bằng `Ctrl+C`.
 
+## Chỉ số quái theo vùng
+
+`MobCatalog` là cấu hình phía server cho 16 loài. Mỗi tick là 100 ms;
+tick đánh/di chuyển càng nhỏ thì quái càng nhanh. Chỉ số gốc:
+
+| Loài | HP | Sát thương | Tick đánh | Tick di chuyển |
+| --- | ---: | ---: | ---: | ---: |
+| slime | 40 | 6 | 10 | 4 |
+| mushroom | 55 | 9 | 12 | 5 |
+| snake | 45 | 11 | 8 | 3 |
+| bamboo | 70 | 10 | 12 | 5 |
+| bamboo_yellow | 85 | 13 | 10 | 4 |
+| panda | 120 | 17 | 14 | 5 |
+| kappa_green | 85 | 13 | 10 | 4 |
+| mollusc | 90 | 10 | 14 | 6 |
+| octopus | 100 | 16 | 10 | 4 |
+| lizard | 75 | 14 | 9 | 3 |
+| spider_yellow | 65 | 15 | 8 | 3 |
+| mole | 95 | 13 | 12 | 5 |
+| slime2 | 100 | 14 | 11 | 4 |
+| owl2 | 80 | 16 | 8 | 3 |
+| skull | 110 | 18 | 10 | 4 |
+| spirit | 95 | 20 | 8 | 3 |
+
+Vùng được xác định bằng tiền tố `zoneId` đã đặt trong `world.tmj`:
+`riverside`/`coast` nhân HP và sát thương với 1,1;
+`desert`/`rocky` với 1,2; `snow`/`sea` với 1,3;
+`badlands`/`ruins` với 1,4. Kết quả làm tròn tới số nguyên gần nhất.
+Các vùng còn lại dùng chỉ số gốc. Loài chưa có cấu hình dùng bộ chỉ số slime.
+Ví dụ nhện sa mạc có 78 HP/18 sát thương, nhện hoang địa có 91 HP/21 sát thương.
+Đổi tên tiền tố vùng trong Tiled cần cập nhật quy tắc tương ứng trong `MobCatalog`.
+
+Sát thương thực nhận vẫn trừ giáp nhân vật và tối thiểu là 1. Khi hồi sinh,
+quái giữ nguyên chỉ số và hồi đầy HP. Mật độ, thời gian hồi sinh, bán kính
+phát hiện/đuổi vẫn lấy từ từng vùng spawn trong Tiled. Đây là bộ thông số
+khởi đầu để chơi thử và cân bằng tiếp.
+
+## Chạy bằng Docker và deploy trên Render
+
+Từ thư mục gốc repo, build và chạy thử image:
+
+```powershell
+docker build -t lu-khach-server .\source\server
+docker run --rm -p 8080:8080 -e PORT=8080 lu-khach-server
+```
+
+Server đọc cổng từ tham số dòng lệnh; Docker truyền biến `PORT` vào tham số đó.
+Khi deploy trên Render, chọn **New Web Service → Docker**, kết nối repo này, đặt
+branch `main` và **Root Directory** là `source/server`. Để trống Build Command và
+Start Command vì Dockerfile đã khai báo cách build/chạy. Render cấp `PORT` cho
+container; không cần đặt cổng cố định trong dashboard. Mỗi lần push lên `main`,
+Render có thể tự build và deploy lại service.
+
+Sau khi deploy thành công, dùng domain Render trong frontend với giao thức
+WebSocket bảo mật, ví dụ `wss://ten-service.onrender.com`. Frontend HTTPS phải
+kết nối `wss://`, không dùng `ws://`.
+
 ## Map runtime
 
 Server nạp `src/main/resources/maps/world.generated.json`, được xuất từ `source/common/maps/world.tmj`. WorldMap ánh xạ collision sang tiles (0 đi được, 1 bị chặn) và spawns sang playerSpawns. Không tạo bản đồ thay thế. Nếu map chưa định nghĩa safeZone, metadata này chỉ bao các điểm spawn để tương thích contract client; chưa có luật chiến đấu vùng an toàn.
