@@ -204,12 +204,6 @@ input[type="text"]:focus-visible { outline: 2px solid #f1c40f; outline-offset: 3
 .chat-form { display: flex; gap: 8px; }
 .chat-form input[type="text"] { flex: 1; min-width: 0; padding: 7px 10px; font-size: 12px; }
 .chat-form button { padding: 7px 14px; font-size: 12px; flex-shrink: 0; }
-.test-panel { padding: 14px 16px; }
-.test-panel summary { cursor: pointer; color: #f1c40f; font-size: 12px; font-weight: bold; }
-.test-actions { display: flex; flex-direction: column; gap: 8px; margin: 12px 0 10px; }
-.test-actions button { padding: 7px 10px; font-size: 11px; }
-.danger-button { background: #7f1d1d; border-color: #ef4444; }
-.danger-button:hover { background: #991b1b; }
 .player-list .is-dead { color: #f87171; }
 .map-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .map-toolbar button { padding: 6px 10px; font-size: 11px; }

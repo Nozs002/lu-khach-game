@@ -67,14 +67,6 @@ export class WebSocketClient {
         return this.sendJson({ type: 'RESPAWN' });
     }
 
-    sendSimulateDamage(amount: number): boolean {
-        return this.sendJson({ type: 'SIMULATE_DAMAGE', amount });
-    }
-
-    sendSimulateSpawnPotion(): boolean {
-        return this.sendJson({ type: 'SIMULATE_SPAWN_POTION' });
-    }
-
     disconnect(): void {
         this.ws?.close();
     }
