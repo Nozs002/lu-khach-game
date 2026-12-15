@@ -20,7 +20,6 @@ public class NetworkMessage {
     public Long tickDurationMs;
     public String text;
     public String itemId;
-    public Integer amount;
     public WorldMap.MapData map;
     public Object items;
     public Object payload;

@@ -30,9 +30,6 @@ export class LootRespawnFeature {
     private readonly deathOverlayEl: HTMLElement | null;
     private readonly deathCountdownEl: HTMLElement | null;
     private readonly respawnBtn: HTMLButtonElement | null;
-    private readonly testSpawnPotionBtn: HTMLButtonElement | null;
-    private readonly testDamage40Btn: HTMLButtonElement | null;
-    private readonly testSuicideBtn: HTMLButtonElement | null;
 
     private readonly onChatSendClick = () => this.submitChat();
     private readonly onChatInputKeyDown = (event: KeyboardEvent) => {
@@ -47,21 +44,6 @@ export class LootRespawnFeature {
         }
     };
     private readonly onRespawnClick = () => this.requestRespawn();
-    private readonly onTestSpawnPotionClick = () => {
-        if (!this.net.sendSimulateSpawnPotion()) {
-            showError('Chưa kết nối máy chủ.');
-        }
-    };
-    private readonly onTestDamage40Click = () => {
-        if (!this.net.sendSimulateDamage(40)) {
-            showError('Chưa kết nối máy chủ.');
-        }
-    };
-    private readonly onTestSuicideClick = () => {
-        if (!this.net.sendSimulateDamage(100)) {
-            showError('Chưa kết nối máy chủ.');
-        }
-    };
 
     constructor(
         private readonly net: WebSocketClient,
@@ -79,16 +61,10 @@ export class LootRespawnFeature {
         this.deathOverlayEl = document.getElementById('deathOverlay');
         this.deathCountdownEl = document.getElementById('deathCountdown');
         this.respawnBtn = document.getElementById('respawnBtn') as HTMLButtonElement | null;
-        this.testSpawnPotionBtn = document.getElementById('testSpawnPotionBtn') as HTMLButtonElement | null;
-        this.testDamage40Btn = document.getElementById('testDamage40Btn') as HTMLButtonElement | null;
-        this.testSuicideBtn = document.getElementById('testSuicideBtn') as HTMLButtonElement | null;
 
         this.chatSendBtn?.addEventListener('click', this.onChatSendClick);
         this.chatInputEl?.addEventListener('keydown', this.onChatInputKeyDown);
         this.respawnBtn?.addEventListener('click', this.onRespawnClick);
-        this.testSpawnPotionBtn?.addEventListener('click', this.onTestSpawnPotionClick);
-        this.testDamage40Btn?.addEventListener('click', this.onTestDamage40Click);
-        this.testSuicideBtn?.addEventListener('click', this.onTestSuicideClick);
     }
 
     public reset(): void {
@@ -445,8 +421,5 @@ export class LootRespawnFeature {
         this.chatSendBtn?.removeEventListener('click', this.onChatSendClick);
         this.chatInputEl?.removeEventListener('keydown', this.onChatInputKeyDown);
         this.respawnBtn?.removeEventListener('click', this.onRespawnClick);
-        this.testSpawnPotionBtn?.removeEventListener('click', this.onTestSpawnPotionClick);
-        this.testDamage40Btn?.removeEventListener('click', this.onTestDamage40Click);
-        this.testSuicideBtn?.removeEventListener('click', this.onTestSuicideClick);
     }
 }

@@ -140,12 +140,6 @@ public class GameServer extends WebSocketServer {
                     case "RESPAWN":
                         handleRespawn(conn);
                         break;
-                    case "SIMULATE_DAMAGE":
-                        handleSimulateDamage(conn, input);
-                        break;
-                    case "SIMULATE_SPAWN_POTION":
-                        handleSimulateSpawnPotion(conn);
-                        break;
                     default:
                         sendError(conn, "UNSUPPORTED_COMMAND", "Loại lệnh không được hỗ trợ.");
                         break;
@@ -224,31 +218,6 @@ public class GameServer extends WebSocketServer {
         conn.send(gson.toJson(result.toNetworkMessage(worldContext.getCurrentTick())));
         flushAndBroadcastEvents();
         if (result.isAccepted()) broadcastState();
-    }
-
-    private void handleSimulateDamage(WebSocket conn, NetworkMessage input) {
-        Player player = players.get(conn);
-        if (player == null) {
-            sendError(conn, "JOIN_REQUIRED", "Bạn cần vào game trước.");
-            return;
-        }
-        int amount = input.amount != null && input.amount > 0 ? input.amount : 40;
-        lootRespawnSystem.applyDamageToPlayer("env-test", player, amount);
-        conn.send(gson.toJson(NetworkMessage.ack(worldContext.getCurrentTick(), "SIMULATE_DAMAGE")));
-        flushAndBroadcastEvents();
-        broadcastState();
-    }
-
-    private void handleSimulateSpawnPotion(WebSocket conn) {
-        Player player = players.get(conn);
-        if (player == null) {
-            sendError(conn, "JOIN_REQUIRED", "Bạn cần vào game trước.");
-            return;
-        }
-        lootRespawnSystem.spawnPotionNear(player.getX(), player.getY());
-        conn.send(gson.toJson(NetworkMessage.ack(worldContext.getCurrentTick(), "SIMULATE_SPAWN_POTION")));
-        flushAndBroadcastEvents();
-        broadcastState();
     }
 
     private void emit(String type, Object payload) {
